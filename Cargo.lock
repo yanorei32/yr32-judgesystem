@@ -1452,9 +1452,9 @@ checksum = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
 
 [[package]]
 name = "static-files"
-version = "0.3.1"
+version = "0.3.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "493af46ab6e8d5409eb02ced7af4bbc97643de491df7b4afcd1cd8fdcc91dc82"
+checksum = "cc366519c5d8e85176ec6a8d83f2984095d91972fe2de374fc74ea370dc9e364"
 dependencies = [
  "change-detection",
  "mime_guess",
